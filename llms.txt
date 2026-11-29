@@ -1,4 +1,4 @@
-# Richmond Car Detailing Co
+# Richmond Mobile Car Detailing Co
 
 > Appointment-based mobile car detailing in Richmond, Texas.
 
@@ -8,7 +8,7 @@
 - [Local service information](https://richmondcardetailingco.shop/#local-detailing): How mobile detailing works in Richmond.
 
 ## Verified business facts
-- Business name: Richmond Car Detailing Co
+- Business name: Richmond Mobile Car Detailing Co
 - Primary service area: Richmond, Texas
 - Telephone: +1 832-924-3582
 - Service: Appointment-based mobile car detailing
