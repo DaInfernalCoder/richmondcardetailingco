@@ -15,3 +15,9 @@ node_modules
 /scripts/check_live.py
 .github
 markdown.mjs
+/GMB-INFO.txt
+/SOURCES.txt
+/logo
+/cover-photos
+/business-photos
+/seo

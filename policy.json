@@ -1,5 +1,37 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.richmondcardetailingco.shop",
@@ -31,29 +63,53 @@
     }
   ],
   "files": [
+    "/404.html",
+    "/609c1ec4a0517ac623eecb826e8cbae1.txt",
     "/about/index.html",
-    "/assets/fonts/archivo-black.ttf",
-    "/assets/fonts/ibm-plex-mono-500.ttf",
-    "/assets/fonts/ibm-plex-mono-600.ttf",
-    "/assets/fonts/manrope-400.ttf",
-    "/assets/fonts/manrope-500.ttf",
-    "/assets/fonts/manrope-600.ttf",
-    "/assets/fonts/manrope-700.ttf",
+    "/assets/favicon.svg",
     "/assets/logo.svg",
-    "/assets/photos/hand-wash.webp",
-    "/assets/photos/hero-chrome-detail.webp",
-    "/assets/photos/interior-care.webp",
-    "/assets/photos/panel-reflection.webp",
-    "/assets/photos/wheel-rinse.webp",
+    "/assets/richmond-door-rinse.jpg",
+    "/assets/richmond-driveway-spray.jpg",
+    "/assets/richmond-headlight-polish.jpg",
+    "/assets/richmond-hose-wheel.jpg",
+    "/assets/richmond-machine-polish-door.jpg",
+    "/assets/richmond-red-body-polish.jpg",
+    "/assets/richmond-sponge-wheel.jpg",
+    "/assets/richmond-steering-wheel.jpg",
+    "/blog/clean-wheels-brake-dust-safely/index.html",
+    "/blog/hard-water-spots-car-paint-richmond/index.html",
+    "/blog/index.html",
+    "/blog/inspect-used-car-interior-before-buying/index.html",
+    "/blog/wet-carpet-after-heavy-rain-car/index.html",
     "/contact/index.html",
-    "/favicon.svg",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/fulshear-tx/exterior-car-detailing-fulshear/index.html",
+    "/locations/fulshear-tx/headlight-restoration-fulshear/index.html",
+    "/locations/fulshear-tx/index.html",
+    "/locations/fulshear-tx/interior-car-detailing-fulshear/index.html",
+    "/locations/fulshear-tx/mobile-car-wash-fulshear/index.html",
+    "/locations/index.html",
+    "/locations/pecan-grove-tx/exterior-car-detailing-pecan-grove/index.html",
+    "/locations/pecan-grove-tx/headlight-restoration-pecan-grove/index.html",
+    "/locations/pecan-grove-tx/index.html",
+    "/locations/pecan-grove-tx/interior-car-detailing-pecan-grove/index.html",
+    "/locations/pecan-grove-tx/mobile-car-wash-pecan-grove/index.html",
+    "/locations/richmond-tx/exterior-car-detailing-richmond/index.html",
+    "/locations/richmond-tx/headlight-restoration-richmond/index.html",
+    "/locations/richmond-tx/index.html",
+    "/locations/richmond-tx/interior-car-detailing-richmond/index.html",
+    "/locations/richmond-tx/mobile-car-wash-richmond/index.html",
+    "/locations/rosenberg-tx/exterior-car-detailing-rosenberg/index.html",
+    "/locations/rosenberg-tx/headlight-restoration-rosenberg/index.html",
+    "/locations/rosenberg-tx/index.html",
+    "/locations/rosenberg-tx/interior-car-detailing-rosenberg/index.html",
+    "/locations/rosenberg-tx/mobile-car-wash-rosenberg/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",

@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-  <title id="title">Richmond Mobile Car Detailing Co logo</title>
-  <desc id="desc">A warm inspection beam revealing a W-shaped wash mark</desc>
-  <rect width="120" height="120" rx="18" fill="#17242B"/>
-  <path d="M43 27h34l9 18v48H34V45z" fill="none" stroke="#E3E8E5" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M42 46h36L70 88H50z" fill="#F0B94C" opacity=".92"/>
-  <path d="m43 58 9 22 8-16 8 16 9-22" fill="none" stroke="#17242B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M48 27c0-8 4-12 12-12s12 4 12 12" fill="none" stroke="#7BC7B7" stroke-width="6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 64 64" role="img" aria-label="Richmond Mobile Car Detailing Co logo"><title>Richmond Mobile Car Detailing Co</title><path d="M6 58V26C6 12 18 4 32 4s26 8 26 22v32z" fill="#C4542B"/><path d="M32 14c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z" fill="#F4EBDD"/><path d="M21 38c3.6-3 7-3 11 0s7.4 3 11 0" fill="none" stroke="#C4542B" stroke-width="3" stroke-linecap="round"/><rect x="6" y="52" width="52" height="6" fill="#2B1D17"/></svg>

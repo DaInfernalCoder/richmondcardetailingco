@@ -1,27 +1,39 @@
 # Richmond Mobile Car Detailing Co
 
-> Appointment-based mobile car detailing in Richmond, Texas.
+> Mobile car detailing in Richmond, Texas, serving Richmond, Rosenberg, Fulshear and Pecan Grove: interior detailing, exterior hand wash, mobile car wash and headlight restoration at your address. Call or book online.
 
-## Primary pages
-- [Homepage](https://richmondcardetailingco.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://richmondcardetailingco.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://richmondcardetailingco.shop/#local-detailing): How mobile detailing works in Richmond.
-
-## Verified business facts
-- Business name: Richmond Mobile Car Detailing Co
-- Primary service area: Richmond, Texas
-- Telephone: +1 832-924-3582
-- Service: Appointment-based mobile car detailing
+## Business facts
+- Name: Richmond Mobile Car Detailing Co
+- Address: 7130 N Bridlewood Ct, Richmond, TX 77469
+- Phone: +1 832-924-3582
 - Booking: https://richmondcardetailingco.shop/scheduling
-- Google review profile: https://g.page/r/Cdf8IlIYVpodEBM/review
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Richmond, Rosenberg, Fulshear, Pecan Grove
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://richmondcardetailingco.shop/services/)
+## Services
 - [Interior Car Detailing](https://richmondcardetailingco.shop/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://richmondcardetailingco.shop/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://richmondcardetailingco.shop/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://richmondcardetailingco.shop/services/headlight-restoration/)
+
+## Locations
+- [Richmond, TX](https://richmondcardetailingco.shop/locations/richmond-tx/)
+- [Rosenberg, TX](https://richmondcardetailingco.shop/locations/rosenberg-tx/)
+- [Fulshear, TX](https://richmondcardetailingco.shop/locations/fulshear-tx/)
+- [Pecan Grove, TX](https://richmondcardetailingco.shop/locations/pecan-grove-tx/)
+
+## Company
+- [Home](https://richmondcardetailingco.shop/)
 - [About](https://richmondcardetailingco.shop/about/)
+- [Reviews](https://richmondcardetailingco.shop/reviews/)
+- [Gallery](https://richmondcardetailingco.shop/gallery/)
+- [FAQ](https://richmondcardetailingco.shop/faq/)
 - [Contact](https://richmondcardetailingco.shop/contact/)
-<!-- SEO-NEXT:END -->
+
+## Blog
+- [Blog](https://richmondcardetailingco.shop/blog/)
+- [Hard water spots on car paint: why they happen and how to avoid them](https://richmondcardetailingco.shop/blog/hard-water-spots-car-paint-richmond/)
+- [Wet carpet after a heavy rain: how to dry out a car interior](https://richmondcardetailingco.shop/blog/wet-carpet-after-heavy-rain-car/)
+- [How to clean wheels and brake dust without damaging the finish](https://richmondcardetailingco.shop/blog/clean-wheels-brake-dust-safely/)
+- [Inspecting a used car’s interior before you buy it](https://richmondcardetailingco.shop/blog/inspect-used-car-interior-before-buying/)
